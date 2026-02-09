@@ -58,9 +58,9 @@ function Navbar() {
               <NavLink to="https://docs.google.com/forms/d/e/1FAIpQLSfUV9EVo2T6FPQwI6L5r9-PJy5UwfzxAb-hsJE6POLIoWEDxw/viewform" className="nav-link">Careers</NavLink>
             </li>
 
-            <li className="nav-item">
+            {/* <li className="nav-item">
               <span className="nav-link" onClick={() => handleScroll("contact")}>Contact Us</span>
-            </li>
+            </li> */}
 
           </ul>
         </div>
