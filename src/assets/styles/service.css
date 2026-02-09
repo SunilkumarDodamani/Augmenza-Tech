@@ -1,0 +1,30 @@
+.service-card {
+  border-radius: 12px;
+  transition: all 0.3s ease;
+  background: #ffffff;
+}
+
+.service-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 12px 25px rgba(0, 0, 0, 0.08);
+}
+
+#services{
+    min-height: 100vh;
+  background-image: url("../images/poster2.jpg");
+  background-size: cover;
+  background-position: center;
+}
+
+.service-icon {
+  width: 60px;
+  height: 60px;
+  margin: 0 auto;
+  background-color: #eaf0ff;
+  color: #1f4bd8;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 24px;
+}

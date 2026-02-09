@@ -1,0 +1,24 @@
+.hero-section {
+  min-height:  calc(100vh - 70px); /* still full screen */
+  display: flex;
+  align-items: center;
+  min-height: 100vh;
+  background-image: url("../images/poster1.jpg");
+  background-size: cover;
+  background-position: center;
+  
+}
+
+/* Overlay is now handled globally, so keep it simple or remove if already global */
+.hero-overlay {
+  width: 100%;
+  display: flex;
+  align-items: center;
+}
+
+.color-white {
+  color: #ffffff;
+}
+
+
+

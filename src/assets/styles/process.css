@@ -1,0 +1,45 @@
+.process-underline {
+  width: 60px;
+  height: 3px;
+  background-color: #1e4fd7;
+}
+
+.process-wrapper::before {
+  content: "";
+  position: absolute;
+  top: 35px;
+  left: 7%;
+  right: 7%;
+  height: 2px;
+  background-color: #1e4fd7;
+  z-index: 0;
+}
+
+.process-step {
+  position: relative;
+  z-index: 1;
+}
+
+.process-circle {
+  width: 70px;
+  height: 70px;
+  border: 2px solid #1e4fd7;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 22px;
+  font-weight: 600;
+  color: #1e4fd7;
+  background-color: #fff;
+}
+
+@media (max-width: 768px) {
+  .process-wrapper::before {
+    display: none;
+  }
+
+  .process-step {
+    margin-bottom: 40px;
+  }
+}

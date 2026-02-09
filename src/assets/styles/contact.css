@@ -1,0 +1,36 @@
+.contact-underline {
+  width: 60px;
+  height: 3px;
+  background-color: #1e4fd7;
+}
+#contact{
+    min-height: 100vh;
+  background-image: url("../images/poster2.jpg");
+  background-size: cover;
+  background-position: center;
+}
+.contact-card {
+  background: #e4e3e3;
+  border-radius: 12px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+}
+
+.form-label {
+  font-weight: 500;
+  font-size: 14px;
+}
+
+.form-control,
+.form-select {
+  padding: 12px;
+  border-radius: 8px;
+}
+
+.btn-primary {
+  background-color: #2f5bb7;
+  border: none;
+}
+
+.btn-primary:hover {
+  background-color: #244aa5;
+}

@@ -5,9 +5,64 @@ body {
     sans-serif;
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
+   padding-top: 70px;
 }
 
 code {
   font-family: source-code-pro, Menlo, Monaco, Consolas, 'Courier New',
     monospace;
 }
+/* Navbar hover gradient underline effect */
+.navbar-nav .nav-link {
+  position: relative;
+  color: #ffffff;
+  padding-bottom: 6px;
+  transition: color 0.3s ease;
+}
+
+.navbar-nav .nav-link::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: 0;
+  width: 0%;
+  height: 3px;
+
+  /* 🎨 Mixed / Gradient color */
+  background: linear-gradient(
+    90deg,
+    #38bdf8,   /* light blue */
+    #6366f1,   /* indigo */
+    #a855f7    /* purple */
+  );
+
+  border-radius: 4px;
+  transition: width 0.35s ease;
+}
+
+.navbar-nav .nav-link:hover {
+  color: #38bdf8;
+}
+
+.navbar-nav .nav-link:hover::after {
+  width: 100%;
+}
+
+.app-background {
+  min-height: 100vh;
+  background-image: url("./assets/images/hero.png");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-attachment: fixed;
+}
+
+.app-overlay {
+  min-height: 100vh;
+  background: rgba(0, 0, 0, 0.55);
+}
+
+.app-wrapper {
+  
+}
+
